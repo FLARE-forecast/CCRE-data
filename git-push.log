@@ -190927,3 +190927,27 @@ Completed at 08/17/23 12:24:22 EST
 12/01/26 14:30:43 EST -0500 | To github.com:FLARE-forecast/CCRE-data.git
 12/01/26 14:30:43 EST -0500 |    456147e..8a21b44  8a21b440a8b8d4e7f69d39e324f7a7990f8d53f1 -> ccre-dam-data
 12/01/26 14:30:43 EST -0500 | Successfully pushed: 8a21b440a8b8d4e7f69d39e324f7a7990f8d53f1
+12/01/26 14:30:43 EST -0500 | Processing: /data/annie-logs
+12/01/26 14:30:43 EST -0500 | [annie-logs 3b402be] Tue 2026-12-01 14:30:43 EST
+12/01/26 14:30:43 EST -0500 |  1 file changed, 21 insertions(+)
+12/01/26 14:30:43 EST -0500 | Found unpushed commit(s).
+12/01/26 14:30:47 EST -0500 | To github.com:FLARE-forecast/CCRE-data.git
+12/01/26 14:30:47 EST -0500 |    2c9b807..3b402be  3b402be9c5bda28a55b9bc80b0cb3ae2477d1c7f -> annie-logs
+12/01/26 14:30:47 EST -0500 | Successfully pushed: 3b402be9c5bda28a55b9bc80b0cb3ae2477d1c7f
+12/01/26 14:30:47 EST -0500 | Processing: /data/ccre-eddyflux-data
+12/01/26 14:30:47 EST -0500 | On branch ccre-eddyflux-data
+12/01/26 14:30:47 EST -0500 | Your branch is up to date with 'origin/ccre-eddyflux-data'.
+12/01/26 14:30:47 EST -0500 | 
+12/01/26 14:30:47 EST -0500 | nothing to commit, working tree clean
+12/01/26 14:30:47 EST -0500 | ##########  END  ##########
+12/01/26 20:30:01 EST -0500 | ########## START ##########
+12/01/26 20:30:01 EST -0500 | Processing: /data/ccre-dam-data
+12/01/26 20:30:05 EST -0500 | [ccre-dam-data 0729206] Tue 2026-12-01 20:30:01 EST
+12/01/26 20:30:05 EST -0500 |  2 files changed, 396 insertions(+)
+12/01/26 20:30:05 EST -0500 | Found unpushed commit(s).
+12/01/26 20:30:12 EST -0500 | remote: warning: See https://gh.io/lfs for more information.        
+12/01/26 20:30:12 EST -0500 | remote: warning: File ccre-met.csv is 58.73 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+12/01/26 20:30:12 EST -0500 | remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+12/01/26 20:30:14 EST -0500 | To github.com:FLARE-forecast/CCRE-data.git
+12/01/26 20:30:14 EST -0500 |    8a21b44..0729206  072920670a41b5b82bf34641d122f6768751f940 -> ccre-dam-data
+12/01/26 20:30:14 EST -0500 | Successfully pushed: 072920670a41b5b82bf34641d122f6768751f940
