@@ -173,7 +173,7 @@ qaqc_ccr <- function(data_file = "https://raw.githubusercontent.com/FLARE-foreca
     filter(!is.na(DateTime))
   
   # Set timezone as EST. Streaming sensors don't observe daylight savings
-  ccrwater$DateTime <- force_tz(as.POSIXct(ccrwater$DateTime), tzone = "EST")
+  ccrwater$DateTime <- force_tz(as.POSIXct(ccrwater$DateTime), tzone = "Etc/GMT+5")
   
   # Take out the EXO_Date and EXO_Time column because we don't publish them 
   
@@ -196,8 +196,8 @@ qaqc_ccr <- function(data_file = "https://raw.githubusercontent.com/FLARE-foreca
   ))
   
   # Set timezone as EST. Streaming sensors don't observe daylight savings
-  log$TIMESTAMP_start <- force_tz(as.POSIXct(log$TIMESTAMP_start), tzone = "EST")
-  log$TIMESTAMP_end <- force_tz(as.POSIXct(log$TIMESTAMP_end), tzone = "EST")
+  log$TIMESTAMP_start <- force_tz(as.POSIXct(log$TIMESTAMP_start), tzone = "Etc/GMT+5")
+  log$TIMESTAMP_end <- force_tz(as.POSIXct(log$TIMESTAMP_end), tzone = "Etc/GMT+5")
   
   ### identify the date subsetting for the data
   if (!is.null(start_date)){
