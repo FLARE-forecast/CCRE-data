@@ -26,7 +26,7 @@ qaqc_ccrmet <- function(data_file = 'https://raw.githubusercontent.com/FLARE-for
   #read in manual data from the data logger to fill in missing gaps
   
   # Set timezone as EST. Streaming sensors don't observe daylight savings
-  Met$DateTime <- force_tz(as.POSIXct(Met$DateTime), tzone = "EST")
+  Met$DateTime <- force_tz(as.POSIXct(Met$DateTime), tzone = "Etc/GMT+5")
   
   # There are going to be lots of duplicates so get rid of them
   Met <- Met[!duplicated(Met$DateTime), ]
@@ -56,8 +56,8 @@ qaqc_ccrmet <- function(data_file = 'https://raw.githubusercontent.com/FLARE-for
   print('read in maint log')
   
   # Set timezone as EST. Streaming sensors don't observe daylight savings
-  log$TIMESTAMP_start <- force_tz(as.POSIXct(log$TIMESTAMP_start), tzone = "EST")
-  log$TIMESTAMP_end <- force_tz(as.POSIXct(log$TIMESTAMP_end), tzone = "EST")
+  log$TIMESTAMP_start <- force_tz(as.POSIXct(log$TIMESTAMP_start), tzone = "Etc/GMT+5")
+  log$TIMESTAMP_end <- force_tz(as.POSIXct(log$TIMESTAMP_end), tzone = "Etc/GMT+5")
   
   ### identify the date subsetting for the data
   if (!is.null(start_date)){
@@ -101,8 +101,8 @@ qaqc_ccrmet <- function(data_file = 'https://raw.githubusercontent.com/FLARE-for
       ### Assign variables based on lines in the maintenance log.
       
       ### get start and end time of one maintenance event
-      start <- force_tz(as.POSIXct(log$TIMESTAMP_start[i]), tzone = "EST")
-      end <- force_tz(as.POSIXct(log$TIMESTAMP_end[i]), tzone = "EST")
+      start <- force_tz(as.POSIXct(log$TIMESTAMP_start[i]), tzone = "Etc/GMT+5")
+      end <- force_tz(as.POSIXct(log$TIMESTAMP_end[i]), tzone = "Etc/GMT+5")
       
       ### Get the Reservoir Name
       Reservoir <- log$Reservoir[i]
@@ -431,7 +431,7 @@ qaqc_ccrmet <- function(data_file = 'https://raw.githubusercontent.com/FLARE-for
   #get sunrise and sunset times
   suntimes=getSunlightTimes(date = seq.Date(as.Date("2021-03-29"), Sys.Date(), by = 1),
                             keep = c("sunrise",  "sunset"),
-                            lat = 37.37, lon = -79.96, tz = "EST")
+                            lat = 37.37, lon = -79.96, tz = "Etc/GMT+5")
   
   #create date column
   Met$date <- as.Date(Met$DateTime)
