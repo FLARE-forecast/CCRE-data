@@ -146197,3 +146197,88 @@
 12/09/26 00:11:55 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2001ms
 12/09/26 00:11:55 EST -0500 | rtt min/avg/max/mdev = 43.416/52.836/65.829/9.492 ms
 12/09/26 00:11:55 EST -0500 | ##########  END  ##########
+12/09/26 00:22:53 EST -0500 | ########## START ##########
+12/09/26 00:22:53 EST -0500 |  00:22:53 up 1 min,  0 users,  load average: 0.50, 0.23, 0.09
+12/09/26 00:22:53 EST -0500 | reboot   system boot  5.15.0-119-gener Wed Dec  9 00:21   still running
+12/09/26 00:22:53 EST -0500 | reboot   system boot  5.15.0-119-gener Wed Dec  9 00:10   still running
+12/09/26 00:22:53 EST -0500 | reboot   system boot  5.15.0-119-gener Tue Dec  8 00:21 - 00:10  (23:48)
+12/09/26 00:22:53 EST -0500 | reboot   system boot  5.15.0-119-gener Tue Dec  8 00:10 - 00:10  (23:59)
+12/09/26 00:22:53 EST -0500 | reboot   system boot  5.15.0-119-gener Mon Dec  7 00:21 - 00:10  (23:48)
+12/09/26 00:22:53 EST -0500 | Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+12/09/26 00:22:53 EST -0500 | Bus 001 Device 003: ID 1410:9030 Novatel Wireless MiFi USB730L
+12/09/26 00:22:53 EST -0500 | Bus 001 Device 002: ID 0781:cfcb SanDisk Corp. SDDR-B531
+12/09/26 00:22:53 EST -0500 | Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+12/09/26 00:22:53 EST -0500 | [    2.231759] cdc_ether 1-6:1.0 enx0015ff025968: renamed from eth1
+12/09/26 00:22:53 EST -0500 | [   11.280217] intel-eth-pci 0000:00:1d.1 eno1: FPE workqueue start
+12/09/26 00:22:53 EST -0500 | [   11.280222] intel-eth-pci 0000:00:1d.1 eno1: configuring for inband/sgmii link mode
+12/09/26 00:22:53 EST -0500 | [   15.291536] intel-eth-pci 0000:00:1d.2 eno2: Link is Up - 1Gbps/Full - flow control rx/tx
+12/09/26 00:22:53 EST -0500 | [   15.291576] IPv6: ADDRCONF(NETDEV_CHANGE): eno2: link becomes ready
+12/09/26 00:22:53 EST -0500 | [   15.775728] loop0: detected capacity change from 0 to 8
+12/09/26 00:22:53 EST -0500 | [   16.207858] audit: type=1400 audit(1796793716.156:11): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1642 comm="apparmor_parser"
+12/09/26 00:22:53 EST -0500 | [   16.233181] audit: type=1400 audit(1796793716.184:12): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="/usr/lib/snapd/snap-confine//mount-namespace-capture-helper" pid=1642 comm="apparmor_parser"
+12/09/26 00:22:53 EST -0500 | [   19.159565] audit: type=1400 audit(1796793719.108:13): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1684 comm="apparmor_parser"
+12/09/26 00:22:53 EST -0500 | [   20.068840] Initializing XFRM netlink socket
+12/09/26 00:22:53 EST -0500 | [   20.462681] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+12/09/26 00:22:53 EST -0500 | Filesystem                         Size  Used Avail Use% Mounted on
+12/09/26 00:22:53 EST -0500 | tmpfs                              776M  1.4M  774M   1% /run
+12/09/26 00:22:53 EST -0500 | /dev/mapper/ubuntu--vg-ubuntu--lv   28G  9.3G   17G  36% /
+12/09/26 00:22:53 EST -0500 | tmpfs                              3.8G     0  3.8G   0% /dev/shm
+12/09/26 00:22:53 EST -0500 | tmpfs                              5.0M     0  5.0M   0% /run/lock
+12/09/26 00:22:53 EST -0500 | /dev/nvme0n1                       229G  1.1G  216G   1% /data
+12/09/26 00:22:53 EST -0500 | /dev/sdb2                          2.0G  130M  1.7G   8% /boot
+12/09/26 00:22:53 EST -0500 | /dev/sdb1                          1.1G  6.1M  1.1G   1% /boot/efi
+12/09/26 00:22:53 EST -0500 | 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+12/09/26 00:22:53 EST -0500 |     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+12/09/26 00:22:53 EST -0500 |     inet 127.0.0.1/8 scope host lo
+12/09/26 00:22:53 EST -0500 |        valid_lft forever preferred_lft forever
+12/09/26 00:22:53 EST -0500 |     inet6 ::1/128 scope host 
+12/09/26 00:22:53 EST -0500 |        valid_lft forever preferred_lft forever
+12/09/26 00:22:53 EST -0500 | 2: eno1: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN group default qlen 1000
+12/09/26 00:22:53 EST -0500 |     link/ether 00:01:c0:33:52:e8 brd ff:ff:ff:ff:ff:ff
+12/09/26 00:22:53 EST -0500 |     altname enp0s29f1
+12/09/26 00:22:53 EST -0500 | 3: enx0015ff025968: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+12/09/26 00:22:53 EST -0500 |     link/ether 00:15:ff:02:59:68 brd ff:ff:ff:ff:ff:ff
+12/09/26 00:22:53 EST -0500 |     inet 100.87.55.236/29 metric 100 brd 100.87.55.239 scope global dynamic enx0015ff025968
+12/09/26 00:22:53 EST -0500 |        valid_lft 7172sec preferred_lft 7172sec
+12/09/26 00:22:53 EST -0500 |     inet6 2600:1003:b845:e415:215:ffff:fe02:5968/64 scope global dynamic mngtmpaddr noprefixroute 
+12/09/26 00:22:53 EST -0500 |        valid_lft 86385sec preferred_lft 14385sec
+12/09/26 00:22:53 EST -0500 |     inet6 fe80::215:ffff:fe02:5968/64 scope link 
+12/09/26 00:22:53 EST -0500 |        valid_lft forever preferred_lft forever
+12/09/26 00:22:53 EST -0500 | 4: eno2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+12/09/26 00:22:53 EST -0500 |     link/ether 00:01:c0:33:52:e9 brd ff:ff:ff:ff:ff:ff
+12/09/26 00:22:53 EST -0500 |     altname enp0s29f2
+12/09/26 00:22:53 EST -0500 |     inet 10.10.1.2/24 brd 10.10.1.255 scope global eno2
+12/09/26 00:22:53 EST -0500 |        valid_lft forever preferred_lft forever
+12/09/26 00:22:53 EST -0500 |     inet6 fe80::201:c0ff:fe33:52e9/64 scope link 
+12/09/26 00:22:53 EST -0500 |        valid_lft forever preferred_lft forever
+12/09/26 00:22:53 EST -0500 | 5: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+12/09/26 00:22:53 EST -0500 |     link/ether 7a:c4:9c:97:42:61 brd ff:ff:ff:ff:ff:ff
+12/09/26 00:22:53 EST -0500 |     inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+12/09/26 00:22:53 EST -0500 |        valid_lft forever preferred_lft forever
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:17:43 2026 [pid 8652] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-data/ccre-met.csv", 1322 bytes, 13.66Kbyte/sec
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:17:44 2026 [pid 8661] CONNECT: Client "::ffff:10.10.1.1"
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:17:44 2026 [pid 8660] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:17:46 2026 [pid 8662] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-raw-data/ccre-met.csv", 1322 bytes, 13.53Kbyte/sec
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:19:57 2026 [pid 9599] CONNECT: Client "::ffff:10.10.1.1"
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:19:57 2026 [pid 9598] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:20:00 2026 [pid 9600] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-data/ccre-waterquality2.csv", 382 bytes, 11.20Kbyte/sec
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:20:01 2026 [pid 9607] CONNECT: Client "::ffff:10.10.1.1"
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:20:01 2026 [pid 9606] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/09/26 00:22:53 EST -0500 | Wed Dec  9 00:20:03 2026 [pid 9608] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-raw-data/ccre-waterquality2.csv", 382 bytes, 11.16Kbyte/sec
+12/09/26 00:22:53 EST -0500 | PING github.com (140.82.114.3) 56(84) bytes of data.
+12/09/26 00:22:53 EST -0500 | 64 bytes from lb-140-82-114-3-iad.github.com (140.82.114.3): icmp_seq=1 ttl=50 time=39.9 ms
+12/09/26 00:22:54 EST -0500 | 64 bytes from lb-140-82-114-3-iad.github.com (140.82.114.3): icmp_seq=2 ttl=50 time=36.4 ms
+12/09/26 00:22:55 EST -0500 | 64 bytes from lb-140-82-114-3-iad.github.com (140.82.114.3): icmp_seq=3 ttl=50 time=40.8 ms
+12/09/26 00:22:55 EST -0500 | 
+12/09/26 00:22:55 EST -0500 | --- github.com ping statistics ---
+12/09/26 00:22:55 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2007ms
+12/09/26 00:22:55 EST -0500 | rtt min/avg/max/mdev = 36.448/39.055/40.777/1.874 ms
+12/09/26 00:22:55 EST -0500 | PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+12/09/26 00:22:55 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=1 ttl=113 time=45.6 ms
+12/09/26 00:22:56 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=2 ttl=113 time=52.7 ms
+12/09/26 00:22:57 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=3 ttl=113 time=39.0 ms
+12/09/26 00:22:57 EST -0500 | 
+12/09/26 00:22:57 EST -0500 | --- 8.8.8.8 ping statistics ---
+12/09/26 00:22:57 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2006ms
+12/09/26 00:22:57 EST -0500 | rtt min/avg/max/mdev = 39.045/45.787/52.747/5.595 ms
+12/09/26 00:22:57 EST -0500 | ##########  END  ##########
