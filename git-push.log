@@ -193162,3 +193162,27 @@ Completed at 08/17/23 12:24:22 EST
 12/10/26 14:30:39 EST -0500 | Your branch is up to date with 'origin/ccre-dam-data'.
 12/10/26 14:30:39 EST -0500 | 
 12/10/26 14:30:39 EST -0500 | nothing to commit, working tree clean
+12/10/26 14:30:39 EST -0500 | Processing: /data/annie-logs
+12/10/26 14:30:40 EST -0500 | [annie-logs 67d15db] Thu 2026-12-10 14:30:39 EST
+12/10/26 14:30:40 EST -0500 |  1 file changed, 19 insertions(+)
+12/10/26 14:30:40 EST -0500 | Found unpushed commit(s).
+12/10/26 14:30:44 EST -0500 | To github.com:FLARE-forecast/CCRE-data.git
+12/10/26 14:30:44 EST -0500 |    7e81b97..67d15db  67d15dbd79839e195afaa09be2c57f3b55a351da -> annie-logs
+12/10/26 14:30:44 EST -0500 | Successfully pushed: 67d15dbd79839e195afaa09be2c57f3b55a351da
+12/10/26 14:30:44 EST -0500 | Processing: /data/ccre-eddyflux-data
+12/10/26 14:30:44 EST -0500 | On branch ccre-eddyflux-data
+12/10/26 14:30:44 EST -0500 | Your branch is up to date with 'origin/ccre-eddyflux-data'.
+12/10/26 14:30:44 EST -0500 | 
+12/10/26 14:30:44 EST -0500 | nothing to commit, working tree clean
+12/10/26 14:30:44 EST -0500 | ##########  END  ##########
+12/10/26 20:30:02 EST -0500 | ########## START ##########
+12/10/26 20:30:02 EST -0500 | Processing: /data/ccre-dam-data
+12/10/26 20:30:05 EST -0500 | [ccre-dam-data 317c287] Thu 2026-12-10 20:30:02 EST
+12/10/26 20:30:05 EST -0500 |  2 files changed, 396 insertions(+)
+12/10/26 20:30:05 EST -0500 | Found unpushed commit(s).
+12/10/26 20:30:13 EST -0500 | remote: warning: See https://gh.io/lfs for more information.        
+12/10/26 20:30:13 EST -0500 | remote: warning: File ccre-met.csv is 60.32 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+12/10/26 20:30:13 EST -0500 | remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+12/10/26 20:30:14 EST -0500 | To github.com:FLARE-forecast/CCRE-data.git
+12/10/26 20:30:14 EST -0500 |    7f74aa3..317c287  317c2878a2b7cc587f34e166db9ac3075eae589f -> ccre-dam-data
+12/10/26 20:30:14 EST -0500 | Successfully pushed: 317c2878a2b7cc587f34e166db9ac3075eae589f
