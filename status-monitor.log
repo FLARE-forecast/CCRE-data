@@ -151622,3 +151622,94 @@
 12/20/26 00:25:05 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2004ms
 12/20/26 00:25:05 EST -0500 | rtt min/avg/max/mdev = 34.480/48.830/72.752/17.027 ms
 12/20/26 00:25:05 EST -0500 | ##########  END  ##########
+12/20/26 08:25:01 EST -0500 | ########## START ##########
+12/20/26 08:25:01 EST -0500 |  08:25:01 up  8:03,  0 users,  load average: 0.00, 0.00, 0.00
+12/20/26 08:25:01 EST -0500 | reboot   system boot  5.15.0-119-gener Sun Dec 20 00:21   still running
+12/20/26 08:25:01 EST -0500 | reboot   system boot  5.15.0-119-gener Sun Dec 20 00:10   still running
+12/20/26 08:25:01 EST -0500 | reboot   system boot  5.15.0-119-gener Sat Dec 19 00:21 - 00:10  (23:48)
+12/20/26 08:25:01 EST -0500 | reboot   system boot  5.15.0-119-gener Sat Dec 19 00:10 - 00:10  (23:59)
+12/20/26 08:25:01 EST -0500 | reboot   system boot  5.15.0-119-gener Fri Dec 18 00:21 - 00:10  (23:48)
+12/20/26 08:25:01 EST -0500 | Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+12/20/26 08:25:01 EST -0500 | Bus 001 Device 003: ID 1410:9030 Novatel Wireless MiFi USB730L
+12/20/26 08:25:01 EST -0500 | Bus 001 Device 002: ID 0781:cfcb SanDisk Corp. SDDR-B531
+12/20/26 08:25:01 EST -0500 | Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+12/20/26 08:25:01 EST -0500 | [    2.220066] cdc_ether 1-6:1.0 enx0015ff025968: renamed from eth1
+12/20/26 08:25:01 EST -0500 | [   21.091197] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+12/20/26 08:25:01 EST -0500 | [  105.165219] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | [ 2298.550942] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | [ 5899.070119] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | [ 9499.611006] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | [13100.396961] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | [16696.166977] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | [20296.919638] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | [23897.831889] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | [27498.690578] device nebula1 entered promiscuous mode
+12/20/26 08:25:01 EST -0500 | Filesystem                         Size  Used Avail Use% Mounted on
+12/20/26 08:25:01 EST -0500 | tmpfs                              776M  1.4M  774M   1% /run
+12/20/26 08:25:01 EST -0500 | /dev/mapper/ubuntu--vg-ubuntu--lv   28G  9.4G   17G  36% /
+12/20/26 08:25:01 EST -0500 | tmpfs                              3.8G     0  3.8G   0% /dev/shm
+12/20/26 08:25:01 EST -0500 | tmpfs                              5.0M     0  5.0M   0% /run/lock
+12/20/26 08:25:01 EST -0500 | /dev/nvme0n1                       229G  1.1G  216G   1% /data
+12/20/26 08:25:01 EST -0500 | /dev/sdb2                          2.0G  130M  1.7G   8% /boot
+12/20/26 08:25:01 EST -0500 | /dev/sdb1                          1.1G  6.1M  1.1G   1% /boot/efi
+12/20/26 08:25:01 EST -0500 | 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+12/20/26 08:25:01 EST -0500 |     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+12/20/26 08:25:01 EST -0500 |     inet 127.0.0.1/8 scope host lo
+12/20/26 08:25:01 EST -0500 |        valid_lft forever preferred_lft forever
+12/20/26 08:25:01 EST -0500 |     inet6 ::1/128 scope host 
+12/20/26 08:25:01 EST -0500 |        valid_lft forever preferred_lft forever
+12/20/26 08:25:01 EST -0500 | 2: eno1: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN group default qlen 1000
+12/20/26 08:25:01 EST -0500 |     link/ether 00:01:c0:33:52:e8 brd ff:ff:ff:ff:ff:ff
+12/20/26 08:25:01 EST -0500 |     altname enp0s29f1
+12/20/26 08:25:01 EST -0500 | 3: enx0015ff025968: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+12/20/26 08:25:01 EST -0500 |     link/ether 00:15:ff:02:59:68 brd ff:ff:ff:ff:ff:ff
+12/20/26 08:25:01 EST -0500 |     inet 100.72.120.130/30 metric 100 brd 100.72.120.131 scope global dynamic enx0015ff025968
+12/20/26 08:25:01 EST -0500 |        valid_lft 7030sec preferred_lft 7030sec
+12/20/26 08:25:01 EST -0500 |     inet6 2600:1003:b845:c46d:215:ffff:fe02:5968/64 scope global dynamic mngtmpaddr noprefixroute 
+12/20/26 08:25:01 EST -0500 |        valid_lft 86377sec preferred_lft 14377sec
+12/20/26 08:25:01 EST -0500 |     inet6 fe80::215:ffff:fe02:5968/64 scope link 
+12/20/26 08:25:01 EST -0500 |        valid_lft forever preferred_lft forever
+12/20/26 08:25:01 EST -0500 | 4: eno2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+12/20/26 08:25:01 EST -0500 |     link/ether 00:01:c0:33:52:e9 brd ff:ff:ff:ff:ff:ff
+12/20/26 08:25:01 EST -0500 |     altname enp0s29f2
+12/20/26 08:25:01 EST -0500 |     inet 10.10.1.2/24 brd 10.10.1.255 scope global eno2
+12/20/26 08:25:01 EST -0500 |        valid_lft forever preferred_lft forever
+12/20/26 08:25:01 EST -0500 |     inet6 fe80::201:c0ff:fe33:52e9/64 scope link 
+12/20/26 08:25:01 EST -0500 |        valid_lft forever preferred_lft forever
+12/20/26 08:25:01 EST -0500 | 5: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+12/20/26 08:25:01 EST -0500 |     link/ether 06:f7:02:9c:25:37 brd ff:ff:ff:ff:ff:ff
+12/20/26 08:25:01 EST -0500 |     inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+12/20/26 08:25:01 EST -0500 |        valid_lft forever preferred_lft forever
+12/20/26 08:25:01 EST -0500 | 14: nebula1: <POINTOPOINT,MULTICAST,NOARP,UP,LOWER_UP> mtu 1300 qdisc fq_codel state UNKNOWN group default qlen 500
+12/20/26 08:25:01 EST -0500 |     link/none 
+12/20/26 08:25:01 EST -0500 |     inet 10.10.200.10/24 scope global nebula1
+12/20/26 08:25:01 EST -0500 |        valid_lft forever preferred_lft forever
+12/20/26 08:25:01 EST -0500 |     inet6 fe80::b83f:6f86:66f2:da13/64 scope link stable-privacy 
+12/20/26 08:25:01 EST -0500 |        valid_lft forever preferred_lft forever
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:17:32 2026 [pid 251417] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-data/ccre-met.csv", 1231 bytes, 13.04Kbyte/sec
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:17:33 2026 [pid 251424] CONNECT: Client "::ffff:10.10.1.1"
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:17:33 2026 [pid 251423] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:17:35 2026 [pid 251426] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-raw-data/ccre-met.csv", 1231 bytes, 12.71Kbyte/sec
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:19:57 2026 [pid 252370] CONNECT: Client "::ffff:10.10.1.1"
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:19:57 2026 [pid 252369] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:19:59 2026 [pid 252371] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-data/ccre-waterquality2.csv", 383 bytes, 11.04Kbyte/sec
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:20:00 2026 [pid 252375] CONNECT: Client "::ffff:10.10.1.1"
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:20:00 2026 [pid 252374] [ftpuser] OK LOGIN: Client "::ffff:10.10.1.1"
+12/20/26 08:25:01 EST -0500 | Sun Dec 20 08:20:02 2026 [pid 252376] [ftpuser] OK UPLOAD: Client "::ffff:10.10.1.1", "/data/datalogger-raw-data/ccre-waterquality2.csv", 383 bytes, 10.95Kbyte/sec
+12/20/26 08:25:01 EST -0500 | PING github.com (140.82.113.4) 56(84) bytes of data.
+12/20/26 08:25:02 EST -0500 | 64 bytes from lb-140-82-113-4-iad.github.com (140.82.113.4): icmp_seq=1 ttl=44 time=52.4 ms
+12/20/26 08:25:02 EST -0500 | 64 bytes from lb-140-82-113-4-iad.github.com (140.82.113.4): icmp_seq=2 ttl=44 time=40.2 ms
+12/20/26 08:25:03 EST -0500 | 64 bytes from lb-140-82-113-4-iad.github.com (140.82.113.4): icmp_seq=3 ttl=44 time=39.6 ms
+12/20/26 08:25:03 EST -0500 | 
+12/20/26 08:25:03 EST -0500 | --- github.com ping statistics ---
+12/20/26 08:25:03 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+12/20/26 08:25:03 EST -0500 | rtt min/avg/max/mdev = 39.645/44.100/52.437/5.899 ms
+12/20/26 08:25:03 EST -0500 | PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+12/20/26 08:25:03 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=1 ttl=113 time=32.1 ms
+12/20/26 08:25:04 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=2 ttl=113 time=42.5 ms
+12/20/26 08:25:05 EST -0500 | 64 bytes from 8.8.8.8: icmp_seq=3 ttl=113 time=42.3 ms
+12/20/26 08:25:06 EST -0500 | 
+12/20/26 08:25:06 EST -0500 | --- 8.8.8.8 ping statistics ---
+12/20/26 08:25:06 EST -0500 | 3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+12/20/26 08:25:06 EST -0500 | rtt min/avg/max/mdev = 32.074/38.944/42.491/4.859 ms
+12/20/26 08:25:06 EST -0500 | ##########  END  ##########
