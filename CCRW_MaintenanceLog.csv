@@ -136,3 +136,19 @@ CCR;51;CCRW; 2025-11-25 11:00:00 EST; 2026-02-09 11:55:00 EST; EXOfDOM_RFU_9; EX
 CCR;51;CCRW; 2025-12-02 10:15:00 EST; 2025-12-02 10:35:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean and check EXOs 
 CCR;51;CCRW; 2025-12-09 09:45:00 EST; 2025-12-14 08:55:00 EST; EXOTemp_C_1; EXOWiper_V_1;5;NA;NA; Flag because the EXO2 was caught at a shallower depth on an intake  
 CCR;51;CCRW; 2025-12-15 01:00:00 EST; 2026-02-09 11:55:00 EST; EXOCond_uScm_9; EXOTDS_mgL_9;2;NA; "ccrwater[c(which(Time & ccrwater[,'EXOSpCond_uScm_9']<68.5)),"; Bad Conductivity reading probably due to EXO3 wiper over sensor during reading take out readings below 68.5
+CCR;51;CCRW; 2026-01-17 22:05:00 EST; 2026-01-21 11:45:00 EST; EXOTemp_C_9; EXOWiper_V_9;2;NA;NA; EXO3 malfunction and reading all Nas for every variable
+CCR;51;CCRW; 2026-01-21 11:45:00 EST; 2026-01-21 12:35:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean and checked the 9m EXO3 because it wasn't working
+CCR;51;CCRW; 2026-03-20 19:15:00 EST; 2026-03-20 19:25:00 EST; ThermistorTemp_C_1; LvlTemp_C_13;2;NA;NA; Very very very weir readings from all sensors
+CCR;51;CCRW; 2026-03-24 11:15:00 EST; 2026-03-24 11:25:00 EST; EXOTemp_C_1; EXOWiper_V_1;2;NA;NA; EXO2 malfunction 
+CCR;51;CCRW; 2026-05-01 01:00:00 EST; 2027-12-31 11:55:00 EST; EXOCond_uScm_9; EXOTDS_mgL_9;2;NA; "ccrwater[c(which(Time & ccrwater[,'EXOSpCond_uScm_9']>1000)),"; Bad Conductivity reading take out values over 1000. Look into why
+CCR;51;CCRW; 2026-05-13 23:35:00 EST; 2026-05-13 23:45:00 EST; ThermistorTemp_C_1; LvlTemp_C_13;2;NA;NA; Very very very weir readings from all sensors
+CCR;51;CCRW; 2026-05-25 13:15:00 EST; 2026-05-25 13:45:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean and checked EXOs
+CCR;51;CCRW; 2026-06-11 13:15:00 EST; 2026-06-11 13:45:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean and checked EXOs then moved then down to accomidate water level changes
+CCR;51;CCRW; 2026-07-16 13:25:00 EST; 2026-07-16 13:35:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean and moved EXO2 down but left EXO3
+CCR;51;CCRW; 2026-10-04 16:05:00 EST; 2026-10-04 16:25:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean and moved EXO2 down but left EXO3
+CCR;51;CCRW; 2026-10-17 14:25:00 EST; 2026-10-17 14:35:00 EST; ThermistorTemp_C_1; LvlTemp_C_13;2;NA;NA; Very very very weir readings from all sensors
+CCR;51;CCRW; 2026-10-26 13:15:00 EST; 2026-10-26 14:05:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean EXOs
+CCR;51;CCRW; 2026-12-11 06:05:00 EST; 2025-12-15 18:15:00 EST; EXOTurbidity_FNU_1; EXOTurbidity_FNU_1;2;NA;NA; very spike turbidity readings most likely from wiper
+CCR;51;CCRW; 2026-12-15 18:15:00 EST; 2026-12-15 18:55:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean EXOs and changed wiper in the EXO2
+CCR;51;CCRW; 2026-12-15 18:55:00 EST; 2026-12-16 09:55:00 EST; EXOTemp_C_1; EXOWiper_V_1;2;NA;NA; EXO2 malfunction and reading all 0s for every variable
+CCR;51;CCRW; 2026-12-16 09:55:00 EST; 2026-12-16 12:15:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean EXOs and changed EXO2 body and sensors except for chla and do with SN: 23J102731
