@@ -462,9 +462,9 @@ qaqc_ccr <- function(data_file = "https://raw.githubusercontent.com/FLARE-foreca
   #               "Flag_EXObat_9","Flag_EXOcab_9","Flag_EXOwip_9")
   
   #Flag the data that was removed with 2 for outliers
-  ccrwater[which(ccrwater$EXODepth_m_9 < 6),exo_flag9]<- 2
+  ccrwater[which(ccrwater$EXODepth_m_9 < 5),exo_flag9]<- 2
   #Change the EXO data to NAs when the EXO is above 6m and not due to maintenance
-  ccrwater[which(ccrwater$EXODepth_m_9 < 2), exo_idx9] <- NA  ## COME BACK TO THIS (SHALLOW WATER DEPTH ISSUE). Changed to 2 m for now but revisit - ABP
+  ccrwater[which(ccrwater$EXODepth_m_9 < 5), exo_idx9] <- NA  ## COME BACK TO THIS (SHALLOW WATER DEPTH ISSUE). Moved from 6 to 5 beacuse of low water -ABP
   
   
   # Flag the EXO data when the wiper isn't parked in the right position because it could be on the sensor when taking a reading
