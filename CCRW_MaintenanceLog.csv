@@ -138,6 +138,9 @@ CCR;51;CCRW; 2025-12-09 09:45:00 EST; 2025-12-14 08:55:00 EST; EXOTemp_C_1; EXOW
 CCR;51;CCRW; 2025-12-15 01:00:00 EST; 2027-12-31 11:55:00 EST; EXOCond_uScm_9; EXOTDS_mgL_9;2;NA; "ccrwater[c(which(Time & ccrwater[,'EXOSpCond_uScm_9']<90 | Time & ccrwater[,'EXOSpCond_uScm_9']> 168 )),"; Bad Conductivity reading take out readings below that are not between 90 and 168
 CCR;51;CCRW; 2026-01-17 22:05:00 EST; 2026-01-21 11:45:00 EST; EXOTemp_C_9; EXOWiper_V_9;2;NA;NA; EXO3 malfunction and reading all Nas for every variable
 CCR;51;CCRW; 2026-01-21 11:45:00 EST; 2026-01-21 12:35:00 EST; EXOTemp_C_1; EXOWiper_V_9;1;NA;NA; clean and checked the 9m EXO3 because it wasn't working
+CCR;51;CCRW; 2026-02-02 18:00:00 EST; 2026-02-15 13:45:00 EST; ThermistorTemp_C_1; ThermistorTemp_C_13;5;NA;NA; temp string out of position a little because of ice
+CCR;51;CCRW; 2026-02-02 18:00:00 EST; 2026-02-15 13:45:00 EST; LvlPressure_psi_13; LvlTemp_C_13;1;NA;NA; temp string out of position a little because of ice
+CCR;51;CCRW; 2026-02-02 18:00:00 EST; 2026-02-10 09:10:00 EST; ThermistorTemp_C_4; NA;1;NA;NA; temp string in the ice or just above
 CCR;51;CCRW; 2026-03-20 19:15:00 EST; 2026-03-20 19:25:00 EST; ThermistorTemp_C_1; LvlTemp_C_13;2;NA;NA; Very very very weir readings from all sensors
 CCR;51;CCRW; 2026-03-24 11:15:00 EST; 2026-03-24 11:25:00 EST; EXOTemp_C_1; EXOWiper_V_1;2;NA;NA; EXO2 malfunction 
 CCR;51;CCRW; 2026-05-13 23:35:00 EST; 2026-05-13 23:45:00 EST; ThermistorTemp_C_1; LvlTemp_C_13;2;NA;NA; Very very very weir readings from all sensors
