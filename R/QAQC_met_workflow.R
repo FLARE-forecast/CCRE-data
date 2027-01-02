@@ -45,7 +45,7 @@ qaqc_ccrmet(data_file = met_data,
             output_file = outfile, 
             start_date = last_edi_date,  
             end_date = day_of_run, 
-            notes = FALSE)
+            notes_add = FALSE)
 
 #wq_qaqc <- read_csv('ccre-waterquality_L1.csv')
 
